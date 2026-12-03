@@ -15,7 +15,6 @@ This is a Rust CLI application using `clap` for argument parsing and `reqwest` f
 
 ## Key Patterns
 
-- Environment variables take precedence over the config file; both credentials must be set together
 - The `CredentialSource` trait in `src/config.rs` abstracts environment access for testable credential loading
 - Position values for move operations accept `top`, `bottom`, or numeric positions (calculated as midpoint between adjacent items)
 - Board/list filters accept either 24-character hex IDs or name substrings (case-insensitive)
